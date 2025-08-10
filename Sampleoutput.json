@@ -1,0 +1,32 @@
+{
+    "status": "ok",
+    "totalResults": 2,
+    "articles": [
+        {
+            "source": {
+                "id": null,
+                "name": "NBCSports.com"
+            },
+            "author": "Mike Florio",
+            "title": "Micah Parsons takes note of shade from Jerry Jones - NBC Sports",
+            "description": "Cowboys owner takes issue with Parsons, Prescott missing games due to injury.",
+            "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/micah-parsons-takes-note-of-shade-from-jerry-jones",
+            "urlToImage": "https://nbcsports.brightspotcdn.com/dims4/default/c9ee8ad/2147483647/strip/true/crop/5735x3226+0+299/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0c%2Ffb%2Fc0a7734a4b2491cc20e1251cc4ac%2Fhttps-delivery-gettyimages.com%2Fdownloads%2F2226062084",
+            "publishedAt": "2025-07-22T00:13:17Z",
+            "content": "Micah Parsons should not have shown up for training camp.\r\nOwner Jerry Jones is going to lowball him. Guaranteed. And the only way to avoid it would have been to stay away.\r\nMicah seems to realize it… [+2017 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "NBCSports.com"
+            },
+            "author": "Brentley Romine",
+            "title": "Scottie Scheffler, the standard for Texas men's golf and who will soon serve up 'Scheff's Kitchen' - NBC Sports",
+            "description": "Texas head coach John Fields now considers Scheffler as the standard for greatness, both on and off the course, and soon Scheffler will give Fields' program a new facility.",
+            "url": "https://www.nbcsports.com/golf/news/scottie-scheffler-the-standard-for-texas-mens-golf-and-who-will-soon-serve-up-scheffs-kitchen",
+            "urlToImage": "https://nbcsports.brightspotcdn.com/dims4/default/88671bd/2147483647/strip/true/crop/4149x2334+0+162/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F89%2F48%2F61d4f54543a988b703d079fb249a%2Fhttps-api-imagn.com%2Frest%2Fdownload%2FimageID%3D26674199",
+            "publishedAt": "2025-07-21T23:23:41Z",
+            "content": "Before Scottie Scheffler was a four-time major champion.\r\nBefore he was a major champion at all.\r\nBefore he even captured a PGA Tour title.\r\nScheffler was locked in a battle with Billy Horschel in th… [+4119 chars]"
+        }
+    ]
+}
